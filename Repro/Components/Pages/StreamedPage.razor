@@ -1,0 +1,11 @@
+﻿@page "/streamed"
+@attribute [StreamRendering]
+
+<PageTitle>Streamed</PageTitle>
+
+<h1>With [StreamRendering]</h1>
+
+<p><strong>Expected:</strong> Orders says "Not available right now." Visitors and Revenue show their numbers.</p>
+<p><strong>Actual:</strong> After one second, plain error text replaces the whole page.</p>
+
+<Dashboard />

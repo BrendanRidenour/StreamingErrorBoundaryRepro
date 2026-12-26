@@ -2,6 +2,13 @@
 
 <PageTitle>Home</PageTitle>
 
-<h1>Hello, world!</h1>
+<h1>One failed widget takes down the whole page</h1>
 
-Welcome to your new app.
+<p>Both pages show the same dashboard. Its Orders widget throws inside an <code>ErrorBoundary</code>.</p>
+
+<p><strong>Expected on both pages:</strong> Orders says "Not available right now." Visitors and Revenue show their numbers.</p>
+
+<ul>
+    <li><a href="streamed">With [StreamRendering]</a>: after one second, plain error text replaces the whole page.</li>
+    <li><a href="not-streamed">Without [StreamRendering]</a>: works as expected.</li>
+</ul>

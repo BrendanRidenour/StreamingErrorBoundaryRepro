@@ -1,0 +1,29 @@
+﻿@if (!loaded)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <Widget Title="Visitors">1,204 today</Widget>
+
+    <ErrorBoundary>
+        <ChildContent>
+            <Widget Title="Orders"><OrderCount /></Widget>
+        </ChildContent>
+        <ErrorContent>
+            <Widget Title="Orders">Not available right now.</Widget>
+        </ErrorContent>
+    </ErrorBoundary>
+
+    <Widget Title="Revenue">$8,310 today</Widget>
+}
+
+@code {
+    private bool loaded;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Task.Delay(1000);
+        loaded = true;
+    }
+}

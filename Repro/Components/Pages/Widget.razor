@@ -1,0 +1,14 @@
+﻿<div class="card mb-3">
+    <div class="card-body">
+        <h2 class="card-title h5">@Title</h2>
+        @ChildContent
+    </div>
+</div>
+
+@code {
+    [Parameter, EditorRequired]
+    public string Title { get; set; } = "";
+
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+}
